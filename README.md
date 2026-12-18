@@ -109,6 +109,7 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 ### Document Processing
 
 - [docx](https://github.com/anthropics/skills/tree/main/skills/docx) - Create, edit, analyze Word docs with tracked changes, comments, formatting.
+- [easy-resume](https://github.com/youyinian288/easy-resume-opensource/tree/main/skills/easy-resume) - Build, tailor, ATS-audit against Job Descriptions, and anonymize multilingual resumes across 17 ATS and regional templates (US-ATS, JP JIS, DE DIN, FR CV) via zero-auth MCP. *By [@youyinian288](https://github.com/youyinian288)*
 - [pdf](https://github.com/anthropics/skills/tree/main/skills/pdf) - Extract text, tables, metadata, merge & annotate PDFs.
 - [pptx](https://github.com/anthropics/skills/tree/main/skills/pptx) - Read, generate, and adjust slides, layouts, templates.
 - [xlsx](https://github.com/anthropics/skills/tree/main/skills/xlsx) - Spreadsheet manipulation: formulas, charts, data transformations.
