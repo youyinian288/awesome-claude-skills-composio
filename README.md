@@ -109,6 +109,7 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 ### Document Processing
 
 - [docx](https://github.com/anthropics/skills/tree/main/skills/docx) - Create, edit, analyze Word docs with tracked changes, comments, formatting.
+- [Easy Seal](https://github.com/youyinian288/easy-seal-opensource/tree/main/skills/easy-seal) - Generate custom electronic stamps (300 DPI PNG, SVG, 1:1 mm DXF), remove paper stamp backgrounds, and stamp PDFs locally with zero uploads via [seal.oncebench.com](https://seal.oncebench.com/en/ai) and MCP. *By [@youyinian288](https://github.com/youyinian288)*
 - [pdf](https://github.com/anthropics/skills/tree/main/skills/pdf) - Extract text, tables, metadata, merge & annotate PDFs.
 - [pptx](https://github.com/anthropics/skills/tree/main/skills/pptx) - Read, generate, and adjust slides, layouts, templates.
 - [xlsx](https://github.com/anthropics/skills/tree/main/skills/xlsx) - Spreadsheet manipulation: formulas, charts, data transformations.
